@@ -362,7 +362,8 @@ function renderYTD(m) {
   const pct = (c, p) => p > 0 ? ((c/p)-1)*100 : null;
   const fmt = v => v === null ? 'n/a' : (v >= 0 ? '+' : '') + v.toFixed(1) + '%';
 
-  document.getElementById('hd-period').textContent = 'Jan 2023 – ' + latest;
+  const moNames = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  document.getElementById('hd-period').textContent = moNames[lmo-1] + ' ' + ly;
 
   [['ytd-total','ytd-total-sub', pct(cur.tot,prev.tot)],
    ['ytd-export','ytd-export-sub', pct(cur.ex,prev.ex)],

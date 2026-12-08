@@ -2,8 +2,12 @@
 
 ## china_trade_freight.csv
 
-**Source:** GACC Tabelle 7 (original unit 万吨, converted ÷ 100 = Mio. t).
-Not Ministry of Transport data. Confirmed by cross-reference with GACC monthly research reports.
+**Source:** GACC Sheet 6 — "Freight Supervision Business Statistical Express Report" (监管货运量, 海关监管货运量统计快报).
+Original unit 万吨, converted ÷ 100 = Mio. t. Not Ministry of Transport data.
+
+**Important:** This series covers customs-supervised freight including transit cargo and transshipment goods. It is NOT identical to export weight. The inclusion of transit/transshipment explains why month-on-month tonnage swings cannot be reconciled with individual commodity categories from Tabelle 5/6. Value-per-unit (VpU) MoM comparisons derived from this series are not reliable.
+
+**YoY discrepancy (November 2026):** Sheet 6 directly reports +6.7% YoY for total freight. The November 2026 RECH initially derived +8.5% YoY; corrected to +6.7% (261208_RECH_China-Trade-Balance-Nov2026.md).
 
 **Verification:** Jul–Nov values confirmed against RECH files:
 - Jul 2026 RECH (260808): export 186.23 Mio. t = CSV 186.2 ✓
@@ -16,7 +20,7 @@ The combined Jan+Feb total (export ~291.4 Mio. t) is approximately consistent wi
 
 Consequence: VpU calculations for January and February 2026 are unreliable. All other months are verified.
 
-Correction requires: GACC Tabelle 7 data from the January 2026 or February 2026 monthly data package.
+Correction requires: GACC Sheet 6 data from the January 2026 or February 2026 monthly data package.
 
 ## china_trade_commodities.csv
 

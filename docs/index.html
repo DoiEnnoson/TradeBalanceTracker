@@ -844,19 +844,7 @@ Promise.all([
   // Monatsschicht: API primär, GACC-Handelsbilanz als Fallback fuer Monate,
   // die die API noch nicht hat. Gilt fuer ALLE Top-Line-Charts.
   const mAll = mergeMonthly(m, mm);
-
-  // DEBUG — entfernen nach Verifikation
-  const dbg = document.createElement('div');
-  dbg.style = 'font-family:monospace;font-size:11px;color:#ff0;padding:4px 12px;background:#111;margin-bottom:8px';
-  dbg.innerHTML =
-    'monthly last: ' + (m.length ? m[m.length-1].date : 'LEER') +
-    ' | freight last: ' + (fr.length ? fr[fr.length-1].date : 'LEER') +
-    ' | commodities last: ' + (co.length ? co[co.length-1].date : 'LEER') +
-    ' | mAll last: ';
-  document.body.prepend(dbg);
-
   renderYTD(mAll);
-  dbg.innerHTML += mAll[mAll.length-1].date;
   renderFlows(mAll);
   renderYoY(mAll);
   renderVpU(mAll, fr);
